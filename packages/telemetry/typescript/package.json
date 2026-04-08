@@ -80,7 +80,7 @@
     "msw": "^2.12.3",
     "openai": "^6.17.0",
     "promptl-ai": "catalog:",
-    "rollup": "^4.53.3",
+    "rollup": "^4.59.0",
     "rollup-plugin-dts": "^6.3.0",
     "vitest": "^4.0.15"
   },
