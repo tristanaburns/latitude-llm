@@ -194,11 +194,11 @@
     "js-rouge": "3.0.0",
     "js-yaml": "4.1.0",
     "json-schema": "0.4.0",
-    "lodash-es": "4.17.21",
+    "lodash-es": "4.18.1",
     "loops": "3.3.0",
     "mustache": "4.2.0",
     "nanoid": "5.0.9",
-    "nodemailer": "6.9.14",
+    "nodemailer": "8.0.5",
     "nodemailer-html-to-text": "3.2.0",
     "nodemailer-mailgun-transport": "2.1.5",
     "officeparser": "5.1.1",
@@ -213,7 +213,7 @@
     "safe-regex": "2.1.1",
     "socket.io-client": "4.7.5",
     "stripe": "20.1.0",
-    "uuid": "11.1.0",
+    "uuid": "14.0.0",
     "voyageai": "0.0.8",
     "weaviate-client": "3.9.0",
     "zod": "catalog:"
@@ -247,10 +247,10 @@
     "pg-transactional-tests": "^1.0.9",
     "recast": "^0.23.11",
     "supertest": "^7.0.0",
-    "svelte": "^4.2.19",
+    "svelte": "^5.53.5",
     "vitest": "^3.1.4",
     "vue": "^3.4.38",
-    "yaml": "^2.4.5"
+    "yaml": "^2.8.3"
   },
   "peerDependencies": {
     "dd-trace": "catalog:"
