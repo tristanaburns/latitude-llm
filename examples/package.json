@@ -35,18 +35,18 @@
     "ts:cases:content_moderation": "npm run run:ts -- ./src/cases/content-moderation-system/example.ts"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^1.0.8",
+    "@ai-sdk/openai": "^3.0.71",
     "@anthropic-ai/sdk": "^0.32.1",
     "@latitude-data/sdk": "5.3.1",
     "@pinecone-database/pinecone": "^6.0.1",
     "@vercel/otel": "^1.10.0",
-    "ai": "^4.0.18",
+    "ai": "^6.0.206",
     "dotenv": "^16.5.0",
     "dotenv-cli": "^8.0.0",
     "openai": "^4.68.4",
     "zod": "^3.23.8"
   },
   "devDependencies": {
-    "tsx": "^4.20.6"
+    "tsx": "^4.22.4"
   }
 }
